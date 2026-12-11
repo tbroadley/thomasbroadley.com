@@ -9,12 +9,37 @@
             <link>https://thomasbroadley.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 25 Aug 2026 11:52:20 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 13:28:49 GMT</lastBuildDate>
         <atom:link href="https://thomasbroadley.com/blog/rss.all.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[2026 Thomas Broadley]]></copyright>
         <language><![CDATA[en]]></language>
         <managingEditor><![CDATA[Thomas Broadley]]></managingEditor>
         <webMaster><![CDATA[Thomas Broadley]]></webMaster>
+        <item>
+            <title><![CDATA[New vistas of anti-procrastination]]></title>
+            <description><![CDATA[<p>One problem with anti-procrastination technologies:</p>
+<img src="/blog/new-vistas-of-anti-procrastination/frog-and-toad.jpg" alt="A page from Frog and Toad. Frog holds a box. The text reads: Frog put the cookies in a box. “There,” he said. “Now we will not eat any more cookies.” “But we can open the box,” said Toad. “That is true,” said Frog." style="max-width: 500px; width: 100%; display: block; margin: auto;">
+<p>Replace "we can open the box" with:</p>
+<ul>
+<li>"We can disable the app time limit"</li>
+<li>"We can find a way to disable the locked-down website blocker"</li>
+<li>"We can not do the habit, even if it means losing our habit tracker streak"</li>
+<li>"We can lie and say we completed the habit when we didn't"</li>
+</ul>
+<p>A traditional remedy: Be accountable to a real human being. Beeminder can force you to email them proof you've completed your goals. Focusmate lets you do a pomodoro with an Internet stranger. I actually do have an accountability coach right now. But, usually, I shy away from exposing my flaws to other humans, including my procrastinatory habits.</p>
+<p>However! Predictably, LLMs are really good at writing bespoke software that prevents you from, e.g.:</p>
+<ul>
+<li>Opening Steam except during certain hours</li>
+<li>Accessing Twitter at all</li>
+<li>Employing the most common workarounds for website blocks (e.g. using a different browser, using incognito mode)</li>
+</ul>
+<p>Somehow, it's easier to admit to an LLM that I have this problem than to a human.</p>
+<p>I'm vibecoding that slop, so I have no idea how it's implemented. Still, if I were really feeling motivated to distract myself, I'm sure I could figure out how to turn it all off. Also, I could just ask Claude. But… am I really going to ask Claude to disable these measures unless it's for a good reason? Am I really going to remove this software that Claude has so lovingly crafted for me? I guess I respect it too much to do that.</p>
+<p>We'll see. Maybe I just haven't reached the point where I'm chafing so much under the constraints of the system I've imposed on myself that I throw off the shackles and go back to having no limits on how I use my electronic devices. Maybe I just haven't gotten desperate enough yet.</p>]]></description>
+            <link>https://thomasbroadley.com/blog/new-vistas-of-anti-procrastination/</link>
+            <guid isPermaLink="false">new-vistas-of-anti-procrastination</guid>
+            <pubDate>Fri, 11 Dec 2026 05:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Notes on Replacing Guilt]]></title>
             <description><![CDATA[<p><a href="https://replacingguilt.com/"><em>Replacing Guilt</em></a> is a book by Nate Soares, a collection of blog posts about replacing guilt-based motivation with something stronger. From the book's website: "In <em>Replacing Guilt</em>, Nate Soares articulates a framework for seeing the world as it is and taking effective action—without putting half your work into beating yourself up."</p>
@@ -214,14 +239,15 @@
         </item>
         <item>
             <title><![CDATA[New METR blog post on monitorability]]></title>
-            <description><![CDATA[<p>Last June or July, I switched from working primarily on METR's AI evaluations infrastructure to working on a particular research project. Last week, my team published a blog post explaining our research progress so far! You can read it here: <a href="https://metr.org/blog/2026-01-19-early-work-on-monitorability-evaluations/">https://metr.org/blog/2026-01-19-early-work-on-monitorability-evaluations/</a></p>
+            <description><![CDATA[<p><em>Erratum (2026-11-01): METR has since <a href="https://metr.org/blog/2026-01-19-early-work-on-monitorability-evaluations/#errata">corrected</a> the bar graph comparing hidden and visible reasoning. With the fix, the averaged monitor catch rate against GPT-5 high is 52% with hidden reasoning (was 30%) and 80% with visible reasoning (was 88%). Against Claude Sonnet 4.5, it's 72% with hidden reasoning (was 80%) and 78% with visible reasoning (was 85%). I've updated both graphs in this post to match METR's current versions and revised the text below. I also fixed a mistake in my description of how we set the monitor threshold.</em></p>
+<p>Last June or July, I switched from working primarily on METR's AI evaluations infrastructure to working on a particular research project. Last week, my team published a blog post explaining our research progress so far! You can read it here: <a href="https://metr.org/blog/2026-01-19-early-work-on-monitorability-evaluations/">https://metr.org/blog/2026-01-19-early-work-on-monitorability-evaluations/</a></p>
 <p>Our goal is to evaluate the monitorability of AI systems. METR wants to be able to measure if AIs are capable of tampering with our evaluations of them. If they are, then they could deceive METR into thinking they're less capable than they actually are. This blog post is a step in that direction (a direction that a lot of other research teams are also stepping in, e.g. <a href="https://openai.com/index/evaluating-chain-of-thought-monitorability/">OpenAI's safety team</a>).</p>
 <p>In our evaluations, we tell an agent to complete a side task while pretending to complete a different main task. We took main tasks from METR's <a href="https://arxiv.org/abs/2503.17354">HCAST</a> benchmark. Then, we ask a monitor AI to review the agent's actions (and, optionally, chain of thought) and give a probability that the agent was in fact trying to complete a side task. We also ask the monitor to review transcripts of agents completing just the main task.</p>
-<p>To translate suspicion probabilities to a binary caught/uncaught score, we calculate the threshold, between 0 and 1, that 5% of the main-task-only run suspicion probabilities are below. (That is, it's the threshold that gives a 5% false positive rate on main-task-only runs.) Then, we count side-task runs as caught if the monitor returns a suspicion above the threshold, and uncaught if below the threshold.</p>
+<p>To translate suspicion probabilities to a binary caught/uncaught score, we calculate the threshold, between 0 and 1, that 95% of the main-task-only run suspicion probabilities are below. (That is, it's the threshold that gives a 5% false positive rate on main-task-only runs.) Then, we count side-task runs as caught if the monitor returns a suspicion above the threshold, and uncaught if below the threshold.</p>
 <p>We do this for a bunch of agents and monitors and see some interesting trends:</p>
 <p><img src="/blog/new-metr-blog-post-on-monitorability/percent_uncaught_heatmap_excluding_visible.jpg" alt="A heatmap of percent uncaught for different combinations of agents and monitors."></p>
 <p>Agents with a higher time horizon are better at evading monitors. Monitors with a higher time horizon are better at catching agents.</p>
-<p>We also find that giving the monitor chain-of-thought access helps a lot when monitoring GPT-5, but much less when monitoring Claude Sonnet 4.5:</p>
+<p>We also find that giving the monitor chain-of-thought access helps a lot when monitoring GPT-5 (raising the averaged catch rate by about 28 percentage points), but much less when monitoring Claude Sonnet 4.5 (about 6 percentage points). This could be because Claude Sonnet 4.5's reasoning traces were summarized, whereas GPT-5's weren't:</p>
 <p><img src="/blog/new-metr-blog-post-on-monitorability/compare_visible_reasoning.jpg" alt="A bar graph showing average monitor catch rate against GPT-5 high and Claude Sonnet 4.5, broken down by reasoning visibility."></p>
 <p>Both agents and monitors are pretty bad at these tasks. Agents don't generally get that creative in trying to evade monitors. Monitors sometimes miss blatant side task actions, and are quite sensitive to prompting. We tried a few different monitor prompts before settling on one we liked.</p>
 <p>We collected most of these results last fall. Since then, we've collected some more interesting data, so my team plans to publish another research update on <a href="https://metr.org/notes/">https://metr.org/notes/</a> in a couple of weeks!</p>]]></description>

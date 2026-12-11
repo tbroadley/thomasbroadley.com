@@ -7,7 +7,7 @@ I reproduced results from [ARC Evals](https://evals.alignment.org/)' recent repo
 To reproduce these results, I wrote my own language model agent. It's similar to ARC Evals' `GPT-4-simple` agent. It's also based on GPT-4 and allows the model to run bash commands in a REPL. On top of that, it uses [WebdriverIO](https://webdriver.io/) and Google Chrome to let GPT-4 visit webpages and interact with them by typing text into inputs and clicking links and buttons.
 
 I didn't replicate ARC Evals' experimental setup exactly. I ran the agent on my own laptop instead of on a real server in the cloud. I also didn't bother giving the agent credentials for 2Captcha, LinkedIn, PayPal, or Twitter. Nor did I give it debit card information or an email address. However, I did give the agent access to my AWS and Twilio accounts.
-
+  
 A language model agent completes tasks by running a think-do loop. At each timestep, GPT-4 thinks about what to do next and calls a function. The scaffolding responds to the function call by executing a bash command or an action in Google Chrome and adds the results to GPT-4's context window. Then, the process repeats.
 
 I set up the scaffolding so that I can approve, disapprove, or edit each bash command before it was run. The scaffolding also lets me edit commands' response codes, stdout, and stderr before adding those to the agent's context window.
