@@ -9,7 +9,7 @@ Recently, I've been working on a team that's developing monitorability evaluatio
 I'm also a co-author of four of METR's papers:
 
 - ["Measuring AI Abilities to Conceal and Detect Off Task Actions"](https://arxiv.org/abs/2612.25063), on how well AI agents can hide side tasks and how well AI monitors can catch them
-  - Press coverage: [The Verge](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research), [Crypto Briefing](https://cryptobriefing.com/metr-ai-agents-conceal-side-tasks/), [TokenPost](https://www.tokenpost.com/news/technology/75996), [Unite.AI](https://www.unite.ai/metr-finds-newer-ai-agents-better-at-concealing-prompted-side-tasks/)
+  - Press coverage: [The Verge](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
 - ["Measuring AI Ability to Complete Long Tasks"](https://arxiv.org/abs/2503.14499), the paper behind the time horizon graph
 - ["HCAST: Human-Calibrated Autonomy Software Tasks"](https://arxiv.org/abs/2503.17354), a software development benchmark for AI systems
 - ["RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts"](https://arxiv.org/abs/2411.15114), a machine learning research engineering benchmark for AI systems
