@@ -1,11 +1,16 @@
 body {
   font-family: Roboto, Verdana, Geneva, sans-serif;
   font-size: 1rem;
-  line-height: 1.25rem;
+  line-height: 1.375rem;
 
   max-width: 700px;
   margin: 1.5rem auto 0;
   padding: 0 1rem;
+}
+
+a {
+  text-decoration-thickness: 0.5px;
+  text-underline-offset: 0.125em;
 }
 
 h1,
