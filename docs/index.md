@@ -8,7 +8,7 @@ At METR, I work on a team that evaluates models' monitorability.
 
 I'm a co-author of four of METR's papers:
 
-- ["Measuring AI Abilities to Conceal and Detect Off Task Actions"](https://arxiv.org/abs/2612.25063), on how well AI agents can hide side tasks and how well AI monitors can catch them
+- ["Measuring AI Abilities to Conceal and Detect Off Task Actions"](https://arxiv.org/abs/2612.25063) ([blog post](https://metr.org/blog/2026-12-15-monitorability/)), on how well AI agents can hide side tasks and how well AI monitors can catch them
   - Press coverage: [The Verge](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
 - ["Measuring AI Ability to Complete Long Tasks"](https://arxiv.org/abs/2503.14499), the paper behind the time horizon graph
 - ["HCAST: Human-Calibrated Autonomy Software Tasks"](https://arxiv.org/abs/2503.17354), a software development benchmark for AI systems
@@ -22,7 +22,7 @@ In my spare time, I like to read, lift weights, and play jazz piano.
 
 ## Talks and media
 
-- ["AI Agents Can Trick Their Own Monitors"](https://www.youtube.com/watch?v=GisENQtmn4w) (December 2026), an interview on [MTS](https://www.mts.now/), a daily tech news show, about METR's [paper](https://metr.org/blog/2026-12-15-monitorability/) on AI agents hiding side tasks from AI monitors
+- ["AI Agents Can Trick Their Own Monitors"](https://www.youtube.com/watch?v=GisENQtmn4w) (December 2026), an interview on [MTS](https://www.mts.now/), a daily tech news show, about METR's [paper](https://arxiv.org/abs/2612.25063) on AI agents hiding side tasks from AI monitors
 - ["AI Safety and Alignment: Are We Prepared For What Comes Next?"](https://www.youtube.com/watch?v=14NeDkuTEI8) (December 2026), a panel with Stefanos Kourtis (Institut quantique) and Sébastien Gambs (UQAM), hosted by the Institut quantique at Université de Sherbrooke
 - Keynote on techniques for evaluating the risk of loss of control (November 2026), at ["AI Evaluations for All"](https://safetyweek.ai/schedule/ai-safety-week-day-5-ai-evaluation-transparency-cifar-research-programming), a CIFAR and Canadian AI Safety Institute research workshop in Toronto
 - ["Assessing Loss-of-Control Risk"](https://luma.com/5n6n2h4l) (November 2026), a workshop with Robert Adragna at AI Safety Week in Toronto
