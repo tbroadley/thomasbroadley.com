@@ -4,9 +4,9 @@
 
 I work as a Member of Technical Staff at [METR](https://metr.org/). METR studies AI capabilities, including broad autonomous capabilities and the ability of AI systems to conduct AI research and development. Our goal is to help society understand the capabilities of frontier AI systems, and what risks they pose.
 
-Recently, I've been working on a team that's developing monitorability evaluations. We published a [paper](https://metr.org/blog/2026-12-15-monitorability/) in December 2026, following up on our [early work](https://metr.org/blog/2026-01-19-early-work-on-monitorability-evaluations/) from January.
+At METR, I work on a team that evaluates models' monitorability.
 
-I'm also a co-author of four of METR's papers:
+I'm a co-author of four of METR's papers:
 
 - ["Measuring AI Abilities to Conceal and Detect Off Task Actions"](https://arxiv.org/abs/2612.25063), on how well AI agents can hide side tasks and how well AI monitors can catch them
   - Press coverage: [The Verge](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
