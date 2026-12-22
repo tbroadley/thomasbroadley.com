@@ -22,8 +22,8 @@ In my spare time, I like to read, lift weights, and play jazz piano.
 
 ## Talks and media
 
-- ["AI Agents Can Trick Their Own Monitors"](https://www.youtube.com/watch?v=GisENQtmn4w) (December 2026), an interview on [MTS](https://www.mts.now/), a daily tech news show, about METR's paper on AI agents hiding side tasks from AI monitors
-- ["AI Safety and Alignment: Are We Prepared For What Comes Next?"](https://www.youtube.com/watch?v=14NeDkuTEI8) (December 2026), a panel with Nikil Ravi (Vals AI) and Sébastien Gambs (UQAM), hosted by the Institut quantique at Université de Sherbrooke
+- ["AI Agents Can Trick Their Own Monitors"](https://www.youtube.com/watch?v=GisENQtmn4w) (December 2026), an interview on [MTS](https://www.mts.now/), a daily tech news show, about METR's [paper](https://metr.org/blog/2026-12-15-monitorability/) on AI agents hiding side tasks from AI monitors
+- ["AI Safety and Alignment: Are We Prepared For What Comes Next?"](https://www.youtube.com/watch?v=14NeDkuTEI8) (December 2026), a panel with Stefanos Kourtis (Institut quantique) and Sébastien Gambs (UQAM), hosted by the Institut quantique at Université de Sherbrooke
 - Keynote on techniques for evaluating the risk of loss of control (November 2026), at ["AI Evaluations for All"](https://safetyweek.ai/schedule/ai-safety-week-day-5-ai-evaluation-transparency-cifar-research-programming), a CIFAR and Canadian AI Safety Institute research workshop in Toronto
 - ["Assessing Loss-of-Control Risk"](https://luma.com/5n6n2h4l) (November 2026), a workshop with Robert Adragna at AI Safety Week in Toronto
 - ["Who's Testing Whom? AI Agents and the Limits of Control"](https://www.wildculture.com/article/whos-testing-whom-ai-agents-and-limits-control/2061) (October 2026), a roundtable interview in [The Journal of Wild Culture](https://www.wildculture.com/) on AI agents misbehaving during evaluations and what it means for oversight
