@@ -6,12 +6,13 @@
     <script type="application/ld+json">
        {
          "@context": "https://schema.org",
-         "@type": "SocialMediaPosting",
+         "@type": "BlogPosting",
+         "url": "https://thomasbroadley.com/blog/{{path}}/",
          "headline": "{{title}}",
-         "datePublished": "{{createdAt}}",
+         "datePublished": "{{createdAt}}T00:00:00-05:00",
 
          {{#lastModified}}
-         "dateModified": "{{lastModified}}",
+         "dateModified": "{{lastModified}}T00:00:00-05:00",
          {{/lastModified}}
 
          {{ #headerImage }}
