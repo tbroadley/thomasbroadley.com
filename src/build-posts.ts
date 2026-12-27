@@ -10,7 +10,9 @@ export function buildPosts() {
   const template = readFileSync("templates/post.html", "utf8");
 
   for (const data of posts) {
-    const renderedPost = render(template, data);
+    // Escape "<" so that a title can't close the surrounding script tag
+    const titleJson = JSON.stringify(data.title).replace(/</g, "\\u003c");
+    const renderedPost = render(template, { ...data, titleJson });
 
     const { path } = data;
 
